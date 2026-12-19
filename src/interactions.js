@@ -1,3 +1,4 @@
+import emailjs from '@emailjs/browser';
 export function initInteractions(){
   const root=document.documentElement, theme=document.getElementById('theme-toggle'), menu=document.getElementById('menu-toggle'), nav=document.getElementById('navigation');
   const read=()=>{try{return localStorage.getItem('kp-theme')}catch{return null}};
@@ -11,33 +12,41 @@ export function initInteractions(){
   theme?.addEventListener('click',toggleTheme);menu?.addEventListener('click',toggleMenu);nav?.addEventListener('click',closeMenu);document.addEventListener('keydown',escape);
   const motion=document.getElementById('motion-toggle'),track=document.getElementById('tech-track'),form=document.getElementById('contact-form');
   const toggleMotion=()=>{const paused=motion.getAttribute('aria-pressed')!=='true';motion.setAttribute('aria-pressed',String(paused));motion.setAttribute('aria-label',paused?'Resume technology animation':'Pause technology animation');motion.textContent=paused?'▶':'Ⅱ';track?.classList.toggle('paused',paused);};
-const sendDraft = (e) => {
+const sendDraft = async (e) => {
     e.preventDefault();
 
-    const recipient = form.dataset.email;
-    if (!recipient) return;
-
     const d = new FormData(form);
+    const button = form.querySelector('[type="submit"]');
 
-    const body = `Name: ${d.get('name')}
-Email: ${d.get('email')}
+    const templateParams = {
+        name: d.get('name'),
+        email: d.get('email'),
+        title: d.get('subject'),
+        message: d.get('message')
+    };
 
-${d.get('message')}`;
+    button.disabled = true;
 
-    const params = new URLSearchParams({
-        view: 'cm',
-        fs: '1',
-        to: recipient,
-        su: d.get('subject'),
-        body: body
-    });
+    try {
+        await emailjs.send(
+            'service_8dyrypr',
+            'template_bmwokwa',
+            templateParams,
+            {
+                publicKey: 'BCTfMIRzCGPTc2dkC'
+            }
+        );
 
-    window.open(
-        'https://mail.google.com/mail/?' + params.toString(),
-        '_blank',
-        'noopener,noreferrer'
-    );
-};  motion?.addEventListener('click',toggleMotion);form?.addEventListener('submit',sendDraft);
+        alert('Message sent successfully!');
+        form.reset();
+
+    } catch (error) {
+        console.error('EmailJS Error:', error);
+        alert('Failed to send message.');
+    } finally {
+        button.disabled = false;
+    }
+}; motion?.addEventListener('click',toggleMotion);form?.addEventListener('submit',sendDraft);
   const filters=[...document.querySelectorAll('.skill-filter')], cards=[...document.querySelectorAll('.technology-card')], count=document.getElementById('skill-count'), logos=[...document.querySelectorAll('.brand-logo')];
   const filterSkills=(e)=>{const value=e.currentTarget.dataset.filter;filters.forEach(b=>{const selected=b.dataset.filter===value;b.classList.toggle('selected',selected);b.setAttribute('aria-pressed',String(selected));});let visible=0;cards.forEach(c=>{const show=value==='All'||c.dataset.category===value;c.hidden=!show;if(show){visible++;c.classList.remove('filter-enter');void c.offsetWidth;c.classList.add('filter-enter');}});if(count)count.textContent=visible+' '+(visible===1?'technology':'technologies');};
   const updateLogo=(e)=>{const img=e.currentTarget;img.parentElement.classList.toggle('logo-loaded',img.complete&&img.naturalWidth>0);};

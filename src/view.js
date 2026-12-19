@@ -1567,12 +1567,14 @@ export function Portfolio(h) {
 
         // Contact form
 
+        
+        // Contact form
+
         el(
             'form',
             {
                 id: 'contact-form',
-                className: 'contact-form',
-                'data-email': p.email
+                className: 'contact-form'
             },
 
             el(
@@ -1584,8 +1586,7 @@ export function Portfolio(h) {
             el(
                 'p',
                 { className: 'muted' },
-
-                'Opens your email application with a prepared message.'
+                'Send me a message directly through this form.'
             ),
 
             el(
@@ -1597,7 +1598,6 @@ export function Portfolio(h) {
                 el(
                     'label',
                     null,
-
                     'Your name',
 
                     el(
@@ -1617,7 +1617,6 @@ export function Portfolio(h) {
                 el(
                     'label',
                     null,
-
                     'Your email',
 
                     el(
@@ -1638,7 +1637,6 @@ export function Portfolio(h) {
             el(
                 'label',
                 null,
-
                 'Subject',
 
                 el(
@@ -1647,9 +1645,7 @@ export function Portfolio(h) {
                         name: 'subject',
                         type: 'text',
                         required: true,
-
-                        placeholder:
-                            'Job opportunity or project'
+                        placeholder: 'Job opportunity or project'
                     }
                 )
             ),
@@ -1659,7 +1655,6 @@ export function Portfolio(h) {
             el(
                 'label',
                 null,
-
                 'Message',
 
                 el(
@@ -1668,28 +1663,27 @@ export function Portfolio(h) {
                         name: 'message',
                         rows: 5,
                         required: true,
-
-                        placeholder:
-                            'Tell me about your opportunity…'
+                        placeholder: 'Tell me about your opportunity…'
                     }
                 )
             ),
 
-            // Email submit button
+            // Submit button
 
             el(
                 'button',
                 {
                     className: 'button primary',
-                    type: 'submit',
-                    disabled: !p.email
+                    type: 'submit'
                 },
 
-                'Open in email',
+                'Send Message',
                 icon('arrow')
             )
         )
     );
+
+    
 
 
     // ==========================================
