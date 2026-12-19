@@ -14,11 +14,15 @@ export const profile = {
   skills: [ {label:'Backend',items:['Java','Spring Boot','REST APIs']}, {label:'Frontend',items:['React','JavaScript','HTML','CSS']}, {label:'Databases',items:['Oracle SQL','MySQL']}, {label:'Tools',items:['Git','GitHub']} ],
   experience: [ {role:'Junior Software Engineer',company:'Conprg Technologies',startDate:'2026-07',endDate:'Present',description:''}, {role:'Frontend Developer Intern',company:'Connect Info-System',startDate:'2023-01',endDate:'2023-02',description:'Worked on responsive web interfaces using HTML, CSS and JavaScript.'} ],
   education: [
-    {degree:'Bachelor of Computer Science and Engineering',school:'Saveetha Engineering College',year:'',score:'75%'},
-    {degree:'Higher Secondary (XII)',school:'Govt Boys Higher Secondary School',year:'',score:'78%'},
-    {degree:'Secondary (X)',school:'Govt Boys Higher Secondary School',year:'',score:'70%'}
+    {degree:'Bachelor of Computer Science and Engineering',school:'Saveetha Engineering College',year:'2021-2025',score:'75%'},
+    {degree:'Higher Secondary (XII)',school:'Govt Boys Higher Secondary School',year:'2020-2021',score:'78%'},
+    {degree:'Secondary (X)',school:'Govt Boys Higher Secondary School',year:'2018-2019',score:'70%'}
   ],
-  certifications:[{name:'Java Full Stack Development',issuer:'',url:''}],
+  certifications:[{name:'Java Full Stack Development',issuer:'',url:''},
+    {name:'AWS Cloud Security',issuer:'Amazon Web Service',url:'https://www.credly.com/go/Ji0CNx5m'},
+    {name:' Microsoft Azure Fundamentals',issuer:'Microsoft',url:'https://www.coursera.org/account/accomplishments/verify/4KK1M8HGPNEO'}
+
+  ],
   projects:[{name:'Encrypt–Decrypt using QKD',category:'FULL STACK · SECURITY SIMULATION',description:'A learning-focused application that encrypts and decrypts messages and images using keys from a BB84 quantum key distribution simulation. Includes authentication and QR-based key sharing.',stack:['Java','Spring Boot','React','MySQL'],github:'https://github.com/karthick-2003-coder/Encrypt-Decrypt-using-QKD',demo:'https://encrypt-decrypt-using-qkd.vercel.app/',image:'/images/projects/QKD.png',note:'Software simulation, not quantum hardware or production cryptography.'},
 //   {
 //     name: 'DojoFlow — Karate Class Management System',
