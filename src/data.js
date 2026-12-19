@@ -8,11 +8,11 @@ export const profile = {
   photo: './images/profile.webp', // Replace this image in public/images to update your portrait
   resume: './resume.pdf', // Add public/resume.pdf and change this to './resume.pdf'
   email: 'karthickxyz2003@gmail.com',
-  instagram: '', // Add your public Instagram profile URL
+  instagram: 'https://www.instagram.com/k4r7h1ck.exe?evlk=MXBkb3pxdzVjeWt0Mg%3D%3D&utm_source=qr', // Add your public Instagram profile URL
   github: 'https://github.com/karthick-2003-coder',
   linkedin: 'https://www.linkedin.com/in/karthick-p-196a02266/',
   skills: [ {label:'Backend',items:['Java','Spring Boot','REST APIs']}, {label:'Frontend',items:['React','JavaScript','HTML','CSS']}, {label:'Databases',items:['Oracle SQL','MySQL']}, {label:'Tools',items:['Git','GitHub']} ],
-  experience: [ {role:'Junior Software Engineer',company:'Conprg Technologies',startDate:'',endDate:'Present',description:''}, {role:'Frontend Developer Intern',company:'Connect Info-System',startDate:'',endDate:'',description:'Worked on responsive web interfaces using HTML, CSS and JavaScript.'} ],
+  experience: [ {role:'Junior Software Engineer',company:'Conprg Technologies',startDate:'2026-07',endDate:'Present',description:''}, {role:'Frontend Developer Intern',company:'Connect Info-System',startDate:'2023-01',endDate:'2023-02',description:'Worked on responsive web interfaces using HTML, CSS and JavaScript.'} ],
   education: [
     {degree:'Bachelor of Computer Science and Engineering',school:'Saveetha Engineering College',year:'',score:'75%'},
     {degree:'Higher Secondary (XII)',school:'Govt Boys Higher Secondary School',year:'',score:'78%'},
