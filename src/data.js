@@ -20,33 +20,33 @@ export const profile = {
   ],
   certifications:[{name:'Java Full Stack Development',issuer:'',url:''}],
   projects:[{name:'Encrypt–Decrypt using QKD',category:'FULL STACK · SECURITY SIMULATION',description:'A learning-focused application that encrypts and decrypts messages and images using keys from a BB84 quantum key distribution simulation. Includes authentication and QR-based key sharing.',stack:['Java','Spring Boot','React','MySQL'],github:'https://github.com/karthick-2003-coder/Encrypt-Decrypt-using-QKD',demo:'https://encrypt-decrypt-using-qkd.vercel.app/',image:'/images/projects/QKD.png',note:'Software simulation, not quantum hardware or production cryptography.'},
-  {
-    name: 'DojoFlow — Karate Class Management System',
+//   {
+//     name: 'DojoFlow — Karate Class Management System',
 
-    category: 'FULL-STACK DEVELOPMENT',
+//     category: 'FULL-STACK DEVELOPMENT',
 
-    description: 'A full-stack martial arts management platform featuring dedicated Student and Manager portals, secure authentication, attendance tracking, class scheduling, fee management, online payments and PDF receipts.',
+//     description: 'A full-stack martial arts management platform featuring dedicated Student and Manager portals, secure authentication, attendance tracking, class scheduling, fee management, online payments and PDF receipts.',
 
-    stack: [
-        'React.js',
-        'Java',
-        'Spring Boot',
-        'Spring Security',
-        'JWT',
-        'MySQL',
-        'REST APIs',
-        'Razorpay',
-        'OpenPDF'
-    ],
+//     stack: [
+//         'React.js',
+//         'Java',
+//         'Spring Boot',
+//         'Spring Security',
+//         'JWT',
+//         'MySQL',
+//         'REST APIs',
+//         'Razorpay',
+//         'OpenPDF'
+//     ],
 
-    github: '',
+//     github: '',
 
-    demo: '',
+//     demo: '',
 
-    image: './images/projects/sample.png',
+//     image: './images/projects/sample.png',
 
-    note: 'Razorpay payment integration operates in test mode.'
-}
+//     note: 'Razorpay payment integration operates in test mode.'
+// }
 ]
   
 };
