@@ -19,7 +19,7 @@ export const profile = {
     {degree:'Secondary (X)',school:'Govt Boys Higher Secondary School',year:'',score:'70%'}
   ],
   certifications:[{name:'Java Full Stack Development',issuer:'',url:''}],
-  projects:[{name:'Encrypt–Decrypt using QKD',category:'FULL STACK · SECURITY SIMULATION',description:'A learning-focused application that encrypts and decrypts messages and images using keys from a BB84 quantum key distribution simulation. Includes authentication and QR-based key sharing.',stack:['Java','Spring Boot','React','MySQL'],github:'https://github.com/karthick-2003-coder/Encrypt-Decrypt-using-QKD',demo:'https://karthick-2003-coder.github.io/React-API/',image:'/images/projects/QKD.png',note:'Software simulation, not quantum hardware or production cryptography.'},
+  projects:[{name:'Encrypt–Decrypt using QKD',category:'FULL STACK · SECURITY SIMULATION',description:'A learning-focused application that encrypts and decrypts messages and images using keys from a BB84 quantum key distribution simulation. Includes authentication and QR-based key sharing.',stack:['Java','Spring Boot','React','MySQL'],github:'https://github.com/karthick-2003-coder/Encrypt-Decrypt-using-QKD',demo:'https://encrypt-decrypt-using-qkd.vercel.app/',image:'/images/projects/QKD.png',note:'Software simulation, not quantum hardware or production cryptography.'},
   {
     name: 'DojoFlow — Karate Class Management System',
 
